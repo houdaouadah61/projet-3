@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ESNext" , 
+    "lib": ["DOM", "DOM.Iterable", "ESnext"],
+    "module":"ESNext",
+    "moduleResolution": "Node",
+    "jsx": "react-jsx",
+    "strict": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "noEmit": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "build","dist"]
+}
